@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Communications :: Chat",
 ]
 dependencies = [
-    "fastmcp>=4.2.6",
+    "fastmcp>=4.2.8",
     "hydrogram>=0.2.0",
     "tgcrypto>=1.2.5",
 ]
